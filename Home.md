@@ -8,6 +8,13 @@
 String cookie = Lit.login("BXXXXXXX", "XXXXXXXX");
 ```
 
+参数:  
+- `username`: 学号  
+- `password`: 密码
+
+返回:  
+- 经认证的Cookie字符串（成功）或null（失败），通常格式为`sessionid=xxxxxxxxxxxxxxxx;client_vpn_ticket=xxxxxxxxx;`。
+
 可能的异常:  
 - `HTTPException`: 网络请求异常，请检查你的网络状态，确保已连接可用网络。  
 - `EncryptException`: 加密异常，此异常理论上是不会出现的。如果出现了，大概率是学校更新了加密逻辑(登录所发送的密码是经加密的)。  
