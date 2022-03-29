@@ -16,7 +16,7 @@ String cookie = Lit.login("BXXXXXXX", "XXXXXXXX");
 - 经认证的Cookie字符串（成功）或null（失败），通常格式为`sessionid=xxxxxxxxxxxxxxxx;client_vpn_ticket=xxxxxxxxx;`。
 
 可能的异常:  
-- `HTTPException`: 网络请求异常，请检查你的网络状态，确保已连接可用网络。  
+- `HTTPException`: 网络请求异常，请检查您的网络状态，确保已连接可用网络。  
 - `EncryptException`: 加密异常，此异常理论上是不会出现的。如果出现了，大概率是学校更新了加密逻辑(登录所发送的密码是经加密的)。  
 - `LoginException`: 登录失败，导致原因为账号密码错误或同一用户频繁登录导致的校服务器内部错误。  
 
@@ -40,7 +40,7 @@ Lit.logout(cookie);
 - true（成功） or false（失败，不太可能，报错的概率更大）
 
 可能的异常:  
-- `HTTPException`: 网络请求异常，请检查你的网络状态，确保已连接可用网络。  
+- `HTTPException`: 网络请求异常，请检查您的网络状态，确保已连接可用网络。  
 
 
 
@@ -59,7 +59,7 @@ String token = Lit.registry(cookie);
 - 健康上报平台的token，与健康上报平台相关的方法都需要token  
 
 可能的异常:  
-- `HTTPException`: 网络请求异常，请检查你的网络状态，确保已连接可用网络。  
+- `HTTPException`: 网络请求异常，请检查您的网络状态，确保已连接可用网络。  
 
 注意事项:  
 > 1. 您应当妥善保管您的token，这和Cookie一样重要
@@ -81,6 +81,9 @@ Student student = StudentDirector.getStudent(cookie, token);
 
 返回:  
 - 学生类，包含学生基本信息：id（学号）、nickname（姓名）、sex（性别 0女 1男）、age（年龄）、phone（手机号）、idNumber（身份证号码）、state（学籍状态 1在籍 0其他）、lastLoginTime（最近一次登录时间）、memberIdAesEncrypt（经加密的学号）、birthday（生日）、facultiesCode（学院编号）、facultiesName（学院名）、majorCode（专业编号）、majorName（专业名）、grade（年级）、classCode（班级编号）、className（班级名）、eductionalSystem（学制）、category（科目 本科/专科）、nativaAddress（家庭住址）、localAddress（学校住址）、instructorName（辅导员姓名）、nation（民族）、outlook（政治面貌）、origin（生源地）、imagePath（照片链接）  
+
+可能的异常:  
+- `HTTPException`: 网络请求异常，请检查您的网络状态，确保已连接可用网络。  
 
 注意事项:  
 > 1. eductionalSystem真的没有拼错吗？直接抄的网站响应哈哈，educational和eductional网上都能找到，望英语好的解惑。  
