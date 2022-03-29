@@ -86,5 +86,5 @@ Student student = StudentDirector.getStudent(cookie, token);
 - `HTTPException`: 网络请求异常，请检查您的网络状态，确保已连接可用网络。  
 
 注意事项:  
-> 1. eductionalSystem真的没有拼错吗？直接抄的网站响应哈哈，educational和eductional网上都能找到，望英语好的解惑。  
+> 1. eductionalSystem真的没有拼错吗？直接抄的网站响应哈哈，educational和eductional网上都能找到，望英语好的解惑~  
 > 2. 如果您需要展示个人信息，对敏感信息做遮掩处理是很有必要的，推荐您在后端把这一项工作完成，永远不要把完整的身份证号码等返回给前端（点名批评xxxxxx）。  
