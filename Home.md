@@ -80,11 +80,10 @@ Student student = StudentDirector.getStudent(cookie, token);
 - `token`: 健康上报平台token（通过[外部认证](#外部认证)获得）
 
 返回:  
-- 学生类，包含学生基本信息：id（学号）、nickname（姓名）、sex（性别 0女 1男）、age（年龄）、phone（手机号）、idNumber（身份证号码）、state（学籍状态 1在籍 0其他）、lastLoginTime（最近一次登录时间）、memberIdAesEncrypt（经加密的学号）、birthday（生日）、facultiesCode（学院编号）、facultiesName（学院名）、majorCode（专业编号）、majorName（专业名）、grade（年级）、classCode（班级编号）、className（班级名）、eductionalSystem（学制）、category（科目 本科/专科）、nativaAddress（家庭住址）、localAddress（学校住址）、instructorName（辅导员姓名）、nation（民族）、outlook（政治面貌）、origin（生源地）、imagePath（照片链接）  
+- 学生类，包含学生基本信息：id（学号）、nickname（姓名）、sex（性别 0女 1男）、age（年龄）、phone（手机号）、idNumber（身份证号码）、state（学籍状态 1在籍 0其他）、lastLoginTime（最近一次登录时间）、memberIdAesEncrypt（经加密的学号）、birthday（生日）、facultiesCode（学院编号）、facultiesName（学院名）、majorCode（专业编号）、majorName（专业名）、grade（年级）、classCode（班级编号）、className（班级名）、educationalSystem（学制）、category（科目 本科/专科）、nativaAddress（家庭住址）、localAddress（学校住址）、instructorName（辅导员姓名）、nation（民族）、outlook（政治面貌）、origin（生源地）、imagePath（照片链接）  
 
 可能的异常:  
 - `HTTPException`: 网络请求异常，请检查您的网络状态，确保已连接可用网络。  
 
 注意事项:  
-> 1. eductionalSystem真的没有拼错吗？直接抄的网站响应哈哈，educational和eductional网上都能找到，望英语好的解惑~  
-> 2. 如果您需要展示个人信息，对敏感信息做遮掩处理是很有必要的，推荐您在后端把这一项工作完成，永远不要把完整的身份证号码等返回给前端（点名批评xxxxxx）。  
+> 1. 如果您需要展示个人信息，对敏感信息做遮掩处理是很有必要的，推荐您在后端把这一项工作完成，永远不要把完整的身份证号码等返回给前端（点名批评xxxxxx）。  
